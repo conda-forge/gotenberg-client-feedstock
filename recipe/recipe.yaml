@@ -3,7 +3,7 @@ schema_version: 1
 
 context:
   name: gotenberg-client
-  version: "1.2.0"
+  version: "2.0.0"
 
 package:
   name: ${{ name|lower }}
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/gotenberg_client-${{ version }}.tar.gz
-  sha256: ae777fd963512a6f770647c1739d016fc80594d1fdf7b892e2319b5c81569878
+  sha256: 2ac4ea109ffd57c95ad06eef835982ff7f4873d0794680518bf81730c877507e
 
 build:
   number: 0
